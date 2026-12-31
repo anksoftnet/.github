@@ -1,24 +1,20 @@
 <p align="center">
-  <a href="https://www.anksoft.net"><img src="https://raw.githubusercontent.com/anksoftnet/.github/main/profile/gorsel/kapak.png" alt="AnkSOFT: sunucu, hosting ve oyun altyapısı" width="100%"></a>
+  <a href="https://www.anksoft.net/en"><img src="https://raw.githubusercontent.com/anksoftnet/.github/main/profile/gorsel/cover-en.png" alt="AnkSOFT: servers, hosting and game infrastructure" width="100%"></a>
 </p>
 
-**AnkSOFT**, 2011 yılında Ankara'da kurulmuş bir barındırma ve sunucu sağlayıcısıdır. BTK onaylı yer sağlayıcı olarak sanal ve fiziksel sunucu, web hosting, alan adı ve oyun sunucusu hizmeti veriyoruz.
+**AnkSOFT** is a hosting and server provider founded in Ankara, Türkiye in 2011. Registered as a hosting provider with BTK, the Turkish telecom authority, we offer virtual and dedicated servers, web hosting, domain names and game servers.
 
-### Hizmetlerimiz
+### What we offer
 
-| Hizmet | Ne sunuyoruz |
+| Service | Description |
 |---|---|
-| **[VDS Sunucu](https://www.anksoft.net/vds-sunucu)** | Tam yetkili sanal sunucu |
-| **[Dedicated Sunucu](https://www.anksoft.net/dedicated-server)** | Size ayrılmış fiziksel sunucu |
-| **[Sunucu Barındırma](https://www.anksoft.net/sunucu-barindirma)** | Kendi cihazınız için veri merkezi |
-| **[Web Hosting](https://www.anksoft.net/web-hosting)** ve **[Reseller](https://www.anksoft.net/reseller-hosting)** | cPanel ile site ve bayi barındırma |
-| **[Alan Adı](https://www.anksoft.net/alan-adi)** | .com, .com.tr, .net ve diğer uzantılar |
-| **[Oyun Sunucusu](https://www.anksoft.net/oyun-sunucusu)** | Minecraft, Metin2, CS2, ARK, Rust ve daha fazlası |
+| **[Virtual Servers](https://www.anksoft.net/en/vds-server)** | VDS with full root or administrator access |
+| **[Dedicated Servers](https://www.anksoft.net/en/dedicated-server)** | Physical hardware reserved for you |
+| **[Colocation](https://www.anksoft.net/en/server-hosting)** | Data center space for your own hardware |
+| **[Web Hosting](https://www.anksoft.net/en/web-hosting)** and **[Reseller](https://www.anksoft.net/en/reseller-hosting)** | cPanel hosting for websites and agencies |
+| **[Domains](https://www.anksoft.net/en/domain-names)** | .com, .com.tr, .net and more |
+| **[Game Servers](https://www.anksoft.net/en/game-servers)** | Minecraft, Metin2, CS2, ARK, Rust and more |
 
-### In English
+### Get in touch
 
-AnkSOFT is a hosting provider founded in Ankara, Türkiye in 2011. We offer virtual and dedicated servers, colocation, web hosting, domains and game servers. Visit [anksoft.net/en](https://www.anksoft.net/en) for details.
-
-### İletişim
-
-[Web sitesi](https://www.anksoft.net) · [Müşteri paneli](https://www.anksoft.net/login) · [Bilgi bankası](https://www.anksoft.net/knowledgebase) · [Blog](https://www.anksoft.net/blog) · [Discord](https://discord.gg/kGwcKQKYXa) · [LinkedIn](https://www.linkedin.com/company/anksoft) · [YouTube](https://www.youtube.com/@anksofttr) · [Instagram](https://www.instagram.com/anksoftnet)
+[Website](https://www.anksoft.net/en) · [Discord](https://discord.gg/kGwcKQKYXa) · [LinkedIn](https://www.linkedin.com/company/anksoft) · [YouTube](https://www.youtube.com/@anksofttr) · [Instagram](https://www.instagram.com/anksoftnet) · [info@anksoft.net](mailto:info@anksoft.net)
