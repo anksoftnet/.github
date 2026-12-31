@@ -6,7 +6,7 @@
 
 ### Hizmetlerimiz
 
-| | |
+| Hizmet | Ne sunuyoruz |
 |---|---|
 | **[VDS Sunucu](https://www.anksoft.net/vds-sunucu)** | Tam yetkili sanal sunucu |
 | **[Dedicated Sunucu](https://www.anksoft.net/dedicated-server)** | Size ayrılmış fiziksel sunucu |
